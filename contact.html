@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Jos Excellent — printing and design shop opposite Federal Bank, Muttom, Cherthala, Alappuzha, Kerala. Open Mon–Sat 9AM–8PM." />
+  <title>Contact Us | Jos Excellent — Cherthala, Kerala</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ── Header ─────────────────────────────────────────────── -->
+<header class="header scrolled">
+  <div class="container">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-mark">JE</div>
+        <div class="logo-text">
+          <strong>Jos Excellent</strong>
+          <span data-i18n="com.brand.tagline">Printing &amp; Design</span>
+        </div>
+      </a>
+      <nav class="nav">
+        <a href="index.html"    class="nav-link" data-i18n="com.nav.home">Home</a>
+        <a href="services.html" class="nav-link" data-i18n="com.nav.services">Services</a>
+        <a href="gallery.html"  class="nav-link" data-i18n="com.nav.gallery">Gallery</a>
+        <a href="#" data-config="whatsapp-link" target="_blank" rel="noopener" class="nav-link active" data-i18n="com.nav.contact">Contact</a>
+        <a href="#" data-config="whatsapp-link" data-wa-text="Hi, I'd like to get a quote for a printing project." target="_blank" rel="noopener" class="btn btn-primary nav-cta" data-i18n="com.nav.getQuote">Get a Quote</a>
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button class="lang-toggle-btn active" data-lang="en" type="button">EN</button>
+          <button class="lang-toggle-btn" data-lang="ml" type="button">മലയാളം</button>
+        </div>
+      </nav>
+      <button class="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-nav" role="dialog">
+  <button class="mobile-nav-close">&times;</button>
+  <a href="index.html"    class="nav-link" data-i18n="com.nav.home">Home</a>
+  <a href="services.html" class="nav-link" data-i18n="com.nav.services">Services</a>
+  <a href="gallery.html"  class="nav-link" data-i18n="com.nav.gallery">Gallery</a>
+  <a href="#" data-config="whatsapp-link" target="_blank" rel="noopener" class="nav-link" data-i18n="com.nav.contact">Contact</a>
+  <a href="#" data-config="whatsapp-link" data-wa-text="Hi, I'd like to get a quote for a printing project." target="_blank" rel="noopener" class="btn btn-primary" data-i18n="com.nav.getQuote">Get a Quote</a>
+  <div class="lang-toggle" role="group" aria-label="Language">
+    <button class="lang-toggle-btn active" data-lang="en" type="button">EN</button>
+    <button class="lang-toggle-btn" data-lang="ml" type="button">മലയാളം</button>
+  </div>
+</div>
+
+<!-- ── Page Banner ────────────────────────────────────────── -->
+<section class="page-banner">
+  <div class="container page-banner-content">
+    <span class="section-tag" data-i18n="con.banner.tag">Get in Touch</span>
+    <h1 data-i18n="con.banner.title">Contact Us</h1>
+    <nav class="breadcrumb">
+      <a href="index.html" data-i18n="com.nav.home">Home</a>
+      <span class="breadcrumb-sep">›</span>
+      <span data-i18n="com.nav.contact">Contact</span>
+    </nav>
+  </div>
+</section>
+
+<!-- ── Contact Section ────────────────────────────────────── -->
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- Form -->
+      <div class="contact-form-wrap">
+        <h2 data-i18n="con.form.heading">Send Us an Enquiry</h2>
+        <div class="form-success" id="formSuccess" data-i18n="con.form.success">
+          ✅ Thank you! Your message has been received. We'll get back to you shortly.
+        </div>
+        <form id="contactForm" novalidate action="https://formsubmit.co/josymadamana@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="New enquiry from website contact form" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname" data-i18n-html="con.form.fname.labelHtml">First Name <span style="color:#dc2626">*</span></label>
+              <input type="text" id="fname" name="fname" placeholder="Your first name" data-i18n-placeholder="con.form.fname.placeholder" required />
+              <div class="form-error-msg" data-i18n="con.form.fname.error">First name is required.</div>
+            </div>
+            <div class="form-group">
+              <label for="lname" data-i18n="con.form.lname.label">Last Name</label>
+              <input type="text" id="lname" name="lname" placeholder="Your last name" data-i18n-placeholder="con.form.lname.placeholder" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email" data-i18n="con.form.email.label">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" />
+              <div class="form-error-msg"></div>
+            </div>
+            <div class="form-group">
+              <label for="phone" data-i18n-html="con.form.phone.labelHtml">Phone Number <span style="color:#dc2626">*</span></label>
+              <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" required />
+              <div class="form-error-msg" data-i18n="con.form.phone.error">Phone number is required.</div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="service" data-i18n="con.form.service.label">Service Required</label>
+            <select id="service" name="service">
+              <option value="" data-i18n="con.form.service.default">— Select a service —</option>
+              <option data-i18n="con.form.opt.digitalOffset">Digital Offset Printing</option>
+              <option data-i18n="con.form.opt.multiColour">Multi-Colour Offset Printing</option>
+              <option data-i18n="con.form.opt.poster">Poster Printing</option>
+              <option data-i18n="con.form.opt.flexBanner">Flex / Banner Printing</option>
+              <option data-i18n="con.form.opt.mug">Mug Printing</option>
+              <option data-i18n="con.form.opt.advertising">Print Advertising</option>
+              <option data-i18n="con.form.opt.ebook">E-Book Publishing</option>
+              <option data-i18n="con.form.opt.tourism">Tourism Publishing</option>
+              <option data-i18n="con.form.opt.bookJournal">Book / Journal Publishing</option>
+              <option data-i18n="con.form.opt.other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message" data-i18n-html="con.form.message.labelHtml">Message / Requirements <span style="color:#dc2626">*</span></label>
+            <textarea id="message" name="message" rows="5"
+              placeholder="Describe your project — quantity, size, deadline, and any other details..." data-i18n-placeholder="con.form.message.placeholder" required></textarea>
+            <div class="form-error-msg" data-i18n="con.form.message.error">Please describe your requirements.</div>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center" data-i18n="con.form.submit">
+            Send Enquiry →
+          </button>
+          <p style="font-size:0.78rem;color:var(--gray);margin-top:12px;text-align:center" data-i18n="con.form.note">
+            We typically respond within a few hours during business hours (Mon–Sat, 9 AM–8 PM).
+          </p>
+        </form>
+      </div>
+
+      <!-- Info Sidebar -->
+      <div>
+        <div class="contact-info-card">
+          <h3 data-i18n="con.sidebar.heading">Shop Details</h3>
+
+          <div class="contact-detail">
+            <div class="ci-icon">📍</div>
+            <div>
+              <strong data-i18n="con.detail.addressLabel">Address</strong>
+              <p>M8RP+MG4, Opposite Federal Bank,<br>Muttom, Cherthala,<br>Kerala – 688524, India</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="ci-icon">📞</div>
+            <div>
+              <strong data-i18n="con.detail.phoneLabel">Phone</strong>
+              <p><a data-config="phone-link" href="#"></a></p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="ci-icon">💬</div>
+            <div>
+              <strong data-i18n="con.detail.whatsappLabel">WhatsApp</strong>
+              <p><a data-config="whatsapp-link" data-wa-plain href="#" target="_blank" data-i18n="con.detail.whatsappLinkText">Chat with us on WhatsApp</a></p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="ci-icon">✉️</div>
+            <div>
+              <strong data-i18n="con.detail.emailLabel">Email</strong>
+              <p><a data-config="email-link" data-show-text href="#"></a></p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="ci-icon">💳</div>
+            <div>
+              <strong data-i18n="con.detail.paymentLabel">Payment</strong>
+              <p data-i18n="con.detail.paymentValue">Cash accepted</p>
+            </div>
+          </div>
+
+          <div class="hours-table">
+            <h4 data-i18n="con.hours.heading">Business Hours</h4>
+            <div class="hours-row"><span data-i18n="con.hours.monday">Monday</span><span>9:00 AM – 8:00 PM</span></div>
+            <div class="hours-row"><span data-i18n="con.hours.tuesday">Tuesday</span><span>9:00 AM – 8:00 PM</span></div>
+            <div class="hours-row"><span data-i18n="con.hours.wednesday">Wednesday</span><span>9:00 AM – 8:00 PM</span></div>
+            <div class="hours-row"><span data-i18n="con.hours.thursday">Thursday</span><span>9:00 AM – 8:00 PM</span></div>
+            <div class="hours-row"><span data-i18n="con.hours.friday">Friday</span><span>9:00 AM – 8:00 PM</span></div>
+            <div class="hours-row"><span data-i18n="con.hours.saturday">Saturday</span><span>9:00 AM – 8:00 PM</span></div>
+            <div class="hours-row"><span data-i18n="con.hours.sunday">Sunday</span><span data-i18n="con.hours.closed">Closed</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Map Placeholder -->
+    <div class="map-placeholder">
+      <div class="map-icon">🗺️</div>
+      <strong data-i18n="con.map.heading">Find Us on the Map</strong>
+      <p>M8RP+MG4, Opposite Federal Bank, Muttom, Cherthala, Kerala — 688524</p>
+      <!-- To embed a real Google Map, replace this block with the embed iframe from
+           Google Maps → Share → Embed a map, and paste the <iframe> code here. -->
+      <a href="#" data-config="maps-link"
+         target="_blank" rel="noopener"
+         class="btn btn-outline-dark" style="margin-top:8px" data-i18n="con.map.btn">
+        Open in Google Maps
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── FAQ ────────────────────────────────────────────────── -->
+<section class="section-sm features-bg">
+  <div class="container">
+    <div class="text-center">
+      <span class="section-tag" data-i18n="con.faq.tag">FAQ</span>
+      <h2 class="section-title" data-i18n="con.faq.title">Common Questions</h2>
+    </div>
+    <div style="max-width:760px;margin:40px auto 0;display:flex;flex-direction:column;gap:18px">
+      <details style="background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:20px 24px;cursor:pointer">
+        <summary style="font-weight:600;color:var(--dark);list-style:none;display:flex;justify-content:space-between;gap:16px" data-i18n-html="con.faq.q1Html">
+          What types of things can you print? <span style="color:var(--accent)">+</span>
+        </summary>
+        <p style="margin-top:12px;font-size:0.9rem;color:var(--gray)" data-i18n="con.faq.a1">We print a wide range — textbooks, newspapers, journals, pamphlets, obituary cards, greeting cards, wedding invitations, business cards, brochures, flex banners, posters, mug prints, and more.</p>
+      </details>
+      <details style="background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:20px 24px;cursor:pointer">
+        <summary style="font-weight:600;color:var(--dark);list-style:none;display:flex;justify-content:space-between;gap:16px" data-i18n-html="con.faq.q2Html">
+          How fast can you complete an order? <span style="color:var(--accent)">+</span>
+        </summary>
+        <p style="margin-top:12px;font-size:0.9rem;color:var(--gray)" data-i18n="con.faq.a2">Our hi-tech printers can output 300+ A4 sheets per minute, so most standard orders are completed quickly. Turnaround depends on quantity and type — contact us with your deadline and we'll advise.</p>
+      </details>
+      <details style="background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:20px 24px;cursor:pointer">
+        <summary style="font-weight:600;color:var(--dark);list-style:none;display:flex;justify-content:space-between;gap:16px" data-i18n-html="con.faq.q3Html">
+          Can you print in full colour? <span style="color:var(--accent)">+</span>
+        </summary>
+        <p style="margin-top:12px;font-size:0.9rem;color:var(--gray)" data-i18n="con.faq.a3">Yes — we offer full-colour digital and multi-colour offset printing with rich CMYK colour reproduction. Speak with us about your specific colour requirements.</p>
+      </details>
+      <details style="background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:20px 24px;cursor:pointer">
+        <summary style="font-weight:600;color:var(--dark);list-style:none;display:flex;justify-content:space-between;gap:16px" data-i18n-html="con.faq.q4Html">
+          Do you accept bulk orders? <span style="color:var(--accent)">+</span>
+        </summary>
+        <p style="margin-top:12px;font-size:0.9rem;color:var(--gray)" data-i18n="con.faq.a4">Yes, we handle bulk print orders regularly — from institutional textbook runs to large advertising campaigns. Contact us to discuss pricing and logistics for bulk requirements.</p>
+      </details>
+      <details style="background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:20px 24px;cursor:pointer">
+        <summary style="font-weight:600;color:var(--dark);list-style:none;display:flex;justify-content:space-between;gap:16px" data-i18n-html="con.faq.q5Html">
+          What are your payment options? <span style="color:var(--accent)">+</span>
+        </summary>
+        <p style="margin-top:12px;font-size:0.9rem;color:var(--gray)" data-i18n="con.faq.a5">We currently accept payment by cash. Please contact us if you have specific requirements.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ── Footer ─────────────────────────────────────────────── -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <div class="logo-mark">JE</div>
+          <div class="logo-text">
+            <strong>Jos Excellent</strong>
+            <span data-i18n="com.brand.tagline">Printing &amp; Design</span>
+          </div>
+        </div>
+        <p data-i18n="com.footer.about">Cherthala's premier printing, design, and publishing studio serving the Alappuzha district since 1977.</p>
+        <p class="malayalam">ജോസ് എക്സലന്റ് — ചേർത്തല</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="com.footer.quickLinks">Quick Links</h4>
+        <ul>
+          <li><a href="index.html" data-i18n="com.nav.home">Home</a></li>
+          <li><a href="services.html" data-i18n="com.nav.services">Services</a></li>
+          <li><a href="gallery.html" data-i18n="com.nav.gallery">Gallery</a></li>
+          <li><a href="#" data-config="whatsapp-link" target="_blank" rel="noopener" data-i18n="com.footer.contactUs">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="com.footer.servicesHeading">Services</h4>
+        <ul>
+          <li><a href="services.html" data-i18n="com.footer.svc.offset">Digital Offset Printing</a></li>
+          <li><a href="services.html" data-i18n="com.footer.svc.flex">Flex Printing</a></li>
+          <li><a href="services.html" data-i18n="com.footer.svc.mug">Mug Printing</a></li>
+          <li><a href="services.html" data-i18n="com.footer.svc.book">Book Publishing</a></li>
+          <li><a href="services.html" data-i18n="com.footer.svc.advertising">Print Advertising</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="com.footer.contactHeading">Contact</h4>
+        <div class="footer-contact-item">
+          <span class="icon">📍</span>
+          <span data-config="address"></span>
+        </div>
+        <div class="footer-contact-item">
+          <span class="icon">📞</span>
+          <a data-config="phone-link" href="#"></a>
+        </div>
+        <div class="footer-contact-item">
+          <span class="icon">🕐</span>
+          <span data-config="hours"></span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="com.footer.copyright2026">&copy; 2026 Jos Excellent, Cherthala. All rights reserved.</span>
+      <span data-i18n-html="com.footer.establishedHtml">Established <strong style="color:var(--accent-light)">1977</strong> · Cherthala, Alappuzha, Kerala</span>
+    </div>
+  </div>
+</footer>
+
+<a data-config="whatsapp-link" href="#"
+   class="whatsapp-float" target="_blank" rel="noopener" data-i18n-title="com.whatsapp.tooltip" title="Chat on WhatsApp">💬</a>
+
+<script src="js/config.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
